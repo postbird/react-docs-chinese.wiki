@@ -1,4 +1,4 @@
-### 首页
+### [首页](https://github.com/postbird/react-docs-chinese/wiki)
 
 ### [高级指南部分](https://github.com/postbird/react-docs-chinese/wiki/React-%E9%AB%98%E7%BA%A7%E6%8C%87%E5%8D%97)
 
