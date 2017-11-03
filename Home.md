@@ -1,1 +1,1 @@
-Welcome to the react-docs-chinese wiki!
+# React v16 文档中文翻译
