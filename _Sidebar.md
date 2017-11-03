@@ -20,4 +20,4 @@
 
 ### [API 参考](https://github.com/postbird/react-docs-chinese/wiki/API-%E5%8F%82%E8%80%83)
 
-- [01 React](https://github.com/postbird/react-docs-chinese/wiki/01-React)
+- [01 React](https://github.com/postbird/react-docs-chinese/wiki/01-React-%E9%A1%B6%E7%BA%A7-API)
