@@ -1,4 +1,4 @@
-# React v16 文档中文翻译
+# React v16 中文文档
 
 ## [首页](https://github.com/postbird/react-docs-chinese/wiki)
 
