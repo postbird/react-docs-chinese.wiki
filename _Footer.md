@@ -1,4 +1,2 @@
-Edit by [Postbird - www.ptbird.cn][1]
+Edit by [Postbird - www.ptbird.cn](http://www.ptbird.cn)
 
-
-[1] : http://www.ptbird.cn
